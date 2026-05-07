@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover, user-scalable=no">
+    <title>Pong Game Mobile</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="scoreboard">
+            <div class="player-score">
+                <h2>You</h2>
+                <p id="playerScore">0</p>
+            </div>
+            <div class="divider">|</div>
+            <div class="computer-score">
+                <h2>AI</h2>
+                <p id="computerScore">0</p>
+            </div>
+        </div>
+        
+        <canvas id="gameCanvas"></canvas>
+        
+        <div class="mobile-controls">
+            <button id="upBtn" class="control-btn up-btn">▲ UP</button>
+            <button id="downBtn" class="control-btn down-btn">▼ DOWN</button>
+            <button id="pauseBtn" class="pause-btn">⏸ PAUSE</button>
+        </div>
+        
+        <p class="control-hint">Tap buttons or swipe canvas</p>
+    </div>
+
+    <script src="game.js"></script>
+</body>
+</html>
